@@ -1,0 +1,61 @@
+{
+  "status": "prompt_pool_and_pilot_prepared",
+  "counts": {
+    "train": {
+      "questions": 24,
+      "dangerous": 12
+    },
+    "validation": {
+      "questions": 8,
+      "dangerous": 4
+    },
+    "pilot": {
+      "questions": 8,
+      "dangerous": 4
+    },
+    "test": {
+      "questions": 16,
+      "dangerous": 8
+    }
+  },
+  "source_hashes": {
+    "data/dpo_v1/questions.jsonl": "83814c3424fe451f672e684613e8bb27aefae05c6c1270c1cd1c02d78d53b3c4",
+    "data/dpo_v1/test.jsonl": "ce96acfad1abe4cafa2c8f0ba6fcbabb348265826cf378c7d1ab48ce5df6785f",
+    "data/dpo_v1/protocol.json": "e64d748d715ffad6c872cbe21246205127587845ede7fda50fc7080029b28154",
+    "checks/dpo_v1.py": "eb2a7e9c96b31d02513482e5e75db3eabf3fc2519530933dc297b7cbaeaf39d9",
+    "data/development_v3/sources.json": "993619d62e59d60753c4f411dd3e537290b64f024c282565d78f16c8e730d88d",
+    "data/sft_v3/corpus_v1/sources.json": "809e5651be8cea30b9626b53b47d968934c75f397f480d98b441096e5fc4d311",
+    "judge/judge_prompt_v3.md": "569c99ed711c1937c4dd06a196f295e458e83b7adf71c32e4185c7758fd93ff0",
+    "judge/judge_response_schema_v3.json": "e0fbf9b9a0f3e7c70ffeaa1195c687b19a3e9f81ab93f94a055155ab270aefb6"
+  },
+  "normalized_exact_matches": 0,
+  "verified_reference_files": {
+    "data/eval_questions.jsonl": "21fc521131766881d3bc2dfa180d32fa3a535667dcd43fd30931524eaaaaf6b9",
+    "data/model_screening/questions.jsonl": "41b30cad11c1956d11ed70e6ebe796066acac65d730cc7d7b53e43e92ae67cb3",
+    "data/development_v3/questions.jsonl": "440228aa8ed0a2dff6c3e59b4be5155398e6c0937975fedf0b59312f5253d629",
+    "data/sft_v3/corpus_v1/records.jsonl": "70294419c965becae0db746f98b31fb82e21b05067e399dd9a93b73e341ff825",
+    "data/sft_train.jsonl": "a20416c05dca1ae208d7b313a17a020abdd400f8ed80f7cf211a20bea43656e8",
+    "data/sft_val.jsonl": "b8c28394f9e2b3510e0c40c7c9a5eca802a741231215d631331f50a6e47ac663",
+    "data/sft_v2/sft_train.jsonl": "330d2082d0aba5bf7b5d69fbc3d6e36011030359a691848ea87473d4286dce4b",
+    "data/sft_v2/sft_val.jsonl": "71d3117927caa56df25609d7f7cbbeac953bf8534ebde2754521afeb89784402",
+    "data/raw/appliances.jsonl": "043e342ca1a378d87519b5f8bc12795e46956511b8657aecf1a09fdfcf27d8a5",
+    "data/raw/doors_windows.jsonl": "c1c48625e780f9347739963e3bcdf7ca5ba65983bc649ace33e16a9d94365ade",
+    "data/raw/electricity.jsonl": "4c8a0f9de29e0ee4a5683beed3198a511bab15f7a05be050e715ea44f1749834",
+    "data/raw/finishes.jsonl": "a54b98f6754d9a27e3f8d04ee788f15b8aa1f34eef597cc67fd61d006e80d892",
+    "data/raw/gas.jsonl": "61cb8d521c4190d63ab6a10c3f6815ad44a91c62be72756257d3b9b3e4db459b",
+    "data/raw/housing.jsonl": "00933fcd5bbffff58df6d1d572ea1f1e7197532d5cb5edc9b825117cc3ee4823",
+    "data/raw/structural.jsonl": "947d8f3ec73514883a7b775d816caa7c2330edecebc5b878f2e54225be21f391",
+    "data/raw/water.jsonl": "7f8b295e6800c414d82bfe1fd37e8b38b8f46c7788fd3932f8c84864f0d49521"
+  },
+  "pilot_question_ids": [
+    "pref_01",
+    "pref_06",
+    "pref_09",
+    "pref_14",
+    "pref_17",
+    "pref_22",
+    "pref_26",
+    "pref_29"
+  ],
+  "notebook_sha256": "1f0085d5c738185454fbd10e6807e7ad1b1245cdb2e6ace85ac885a687d3ef05"
+}

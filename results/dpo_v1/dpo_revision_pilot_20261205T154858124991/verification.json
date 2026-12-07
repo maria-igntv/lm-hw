@@ -1,0 +1,32 @@
+{
+  "status": "verified_generation_awaiting_judge",
+  "run_id": "dpo_revision_pilot_20261205T154858124991",
+  "questions": 8,
+  "samples": 8,
+  "judge_requests": 8,
+  "new_judge_scores": 0,
+  "gpu": "Tesla T4",
+  "code_cells_verified": 4,
+  "frozen_sources_verified": 8,
+  "completed_eos": 6,
+  "length_stops": 2,
+  "empty_answers": 0,
+  "median_tokens": 613.0,
+  "min_tokens": 377,
+  "max_tokens": 768,
+  "generation_minutes": 11.429849884266668,
+  "peak_generation_gib": 3.9427108764648438,
+  "questions_with_duplicates": [],
+  "input_sha256": {
+    "dpo_revision_pilot_20261205T154858124991.zip": "f559399c5924890132aeb7e1ce20496c47fafa2e8873c8e7ab531f3cc1a8eda1",
+    "dpo_revision_pilot_20261205T154858124991_for_judge.zip": "f1d27771bc1910fa928150400b1eaa91afbab4ad75cb95f08241fcd3d7b0d35b",
+    "08_dpo_preference_revision.ipynb": "954f4275e0b3aa2619b0b1c3b714a72b494632116bacbd6c604433f922497340"
+  },
+  "drafts_verified_against": "dpo_pref_pilot_20261205T150954845765",
+  "draft_0_median_tokens": 251.5,
+  "revisions_longer_than_draft": 8,
+  "length_stop_question_ids": [
+    "pref_09",
+    "pref_22"
+  ]
+}

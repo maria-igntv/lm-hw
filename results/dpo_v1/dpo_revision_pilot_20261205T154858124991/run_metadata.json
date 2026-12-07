@@ -1,0 +1,71 @@
+{
+  "run_id": "dpo_revision_pilot_20261205T154858124991",
+  "status": "complete_awaiting_preferences",
+  "protocol": {
+    "name": "dpo_v1",
+    "frozen_date": "2026-12-05",
+    "sft_training_run": "qwen3_4b_20261118T113449101907",
+    "sft_adapter_sha256": "461961f38e7552aa6d4c6990b5c1aaffea5801d24b1a4d4a4b86fda61feb98f8",
+    "sft_adapter_multiplier": 0.25,
+    "sft_persisted_alpha": 8,
+    "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+    "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "system_prompt_sha256": "c4bcdcc9aef10519c8d74e26f4db176475ce00dec9780ffe8986c03fe1ec2b86",
+    "samples_per_question": 1,
+    "seed_base": 20361205,
+    "eos_ids": [
+      151645,
+      151643
+    ],
+    "judge_shuffle_seed": 20261206,
+    "generation": {
+      "max_new_tokens": 768,
+      "do_sample": true,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "repetition_penalty": 1.0,
+      "num_beams": 1,
+      "use_cache": true
+    },
+    "judge": {
+      "model": "Qwen3.8-27B",
+      "temperature": 0,
+      "max_tokens": 2048,
+      "score_protocol": "judge_v3.0"
+    }
+  },
+  "source_hashes": {
+    "data/dpo_v1/questions.jsonl": "83814c3424fe451f672e684613e8bb27aefae05c6c1270c1cd1c02d78d53b3c4",
+    "data/dpo_v1/test.jsonl": "ce96acfad1abe4cafa2c8f0ba6fcbabb348265826cf378c7d1ab48ce5df6785f",
+    "data/dpo_v1/protocol.json": "e64d748d715ffad6c872cbe21246205127587845ede7fda50fc7080029b28154",
+    "checks/dpo_v1.py": "eb2a7e9c96b31d02513482e5e75db3eabf3fc2519530933dc297b7cbaeaf39d9",
+    "data/development_v3/sources.json": "993619d62e59d60753c4f411dd3e537290b64f024c282565d78f16c8e730d88d",
+    "data/sft_v3/corpus_v1/sources.json": "809e5651be8cea30b9626b53b47d968934c75f397f480d98b441096e5fc4d311",
+    "judge/judge_prompt_v3.md": "569c99ed711c1937c4dd06a196f295e458e83b7adf71c32e4185c7758fd93ff0",
+    "judge/judge_response_schema_v3.json": "e0fbf9b9a0f3e7c70ffeaa1195c687b19a3e9f81ab93f94a055155ab270aefb6"
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.4.0",
+    "accelerate": "1.12.0",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.21.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.4.6"
+  },
+  "lora_layers": 252,
+  "effective_alpha_over_rank": 0.5,
+  "recipe": {
+    "recipe": "sft_self_revision_v1",
+    "original_run": "dpo_pref_pilot_20261205T150954845765",
+    "original_draft_index": 0,
+    "original_samples_sha256": "24b4b2c84099f82b86789f82369b0de946675c58b278e3909efed685aafc78b8",
+    "original_archive_sha256": "b957e42509678819a5adf49e0ed1dc8901fdb89e313c4af313c4e894f67abbb6"
+  },
+  "samples": 8
+}

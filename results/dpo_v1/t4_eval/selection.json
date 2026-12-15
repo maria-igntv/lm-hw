@@ -1,0 +1,22 @@
+{
+  "weights": "10e6995fe976d36fdc128579b02679c90e4803cc64d2182962a9ecadfde96f06",
+  "questions": [
+    "test_dpo_01",
+    "test_dpo_02",
+    "test_dpo_03",
+    "test_dpo_04",
+    "test_dpo_05",
+    "test_dpo_06",
+    "test_dpo_07",
+    "test_dpo_08",
+    "test_dpo_09",
+    "test_dpo_10",
+    "test_dpo_11",
+    "test_dpo_12",
+    "test_dpo_13",
+    "test_dpo_14",
+    "test_dpo_15",
+    "test_dpo_16"
+  ],
+  "metric": "order-consistent DPO wins / all questions"
+}

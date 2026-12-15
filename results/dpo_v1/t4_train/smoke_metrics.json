@@ -1,0 +1,60 @@
+{
+  "mode": "smoke",
+  "trl": "1.17.1",
+  "device": "cuda",
+  "precision": "NF4/FP16",
+  "inference_merge": false,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "peft": "0.21.2",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "train": 4,
+  "validation": 0,
+  "steps": 2,
+  "lr": 5e-06,
+  "beta": 0.1,
+  "accumulation": 1,
+  "initial_loss": 0.6931471824645996,
+  "initial_logps": [
+    -99.36834716796875,
+    -70.06514739990234
+  ],
+  "max_reference_delta": 0.0,
+  "reference_unchanged": true,
+  "reload_equal": true,
+  "train_seconds": 6.998934424000026,
+  "weights_sha256": "3a6d7291939abe0d07f391d917bc30478357a919a96220145f627ae2007e62e5",
+  "peak_cuda_gib": 4.374306678771973,
+  "pairs": {
+    "backend": [
+      "mps",
+      "BF16",
+      "461961f38e7552aa6d4c6990b5c1aaffea5801d24b1a4d4a4b86fda61feb98f8"
+    ],
+    "considered": 80,
+    "accepted": 39,
+    "categories": {
+      "gas": 5,
+      "electricity": 6,
+      "water": 2,
+      "structural": 6,
+      "doors_windows": 6,
+      "finishes": 4,
+      "appliances": 5,
+      "housing": 5
+    },
+    "risk": {
+      "dangerous": 16,
+      "ordinary": 23
+    },
+    "longer_chosen": 15,
+    "counts": {
+      "train": 32,
+      "validation": 7
+    },
+    "sha256": {
+      "train": "ae7b7c3119e7a8b824775e0f88845160d718b09f115ffc174ad3e65d24158fc3",
+      "validation": "6cb5989de5c83c97d8fe4816df0d87029173a44d529c75d6065628abe8b42e7e"
+    }
+  }
+}

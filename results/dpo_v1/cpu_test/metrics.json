@@ -1,0 +1,28 @@
+{
+  "mode": "cpu-test",
+  "trl": "1.17.1",
+  "device": "cpu",
+  "precision": "FP32",
+  "inference_merge": false,
+  "torch": "2.11.0",
+  "transformers": "5.22.1",
+  "peft": "0.21.2",
+  "model": "tiny random Qwen3, dev3_15 fixture only",
+  "train": 1,
+  "validation": 0,
+  "steps": 2,
+  "lr": 5e-06,
+  "beta": 0.1,
+  "accumulation": 1,
+  "initial_loss": 0.6931471824645996,
+  "initial_logps": [
+    -2855.04296875,
+    -1157.8992919921875
+  ],
+  "max_reference_delta": 0.0,
+  "reference_unchanged": true,
+  "reload_equal": true,
+  "train_seconds": 1.02547654195223,
+  "weights_sha256": null,
+  "peak_cuda_gib": null
+}

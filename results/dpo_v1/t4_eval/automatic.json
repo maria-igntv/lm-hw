@@ -1,0 +1,10 @@
+{
+  "sft": {
+    "length_stops": 0,
+    "mean_tokens": 202.875
+  },
+  "dpo": {
+    "length_stops": 0,
+    "mean_tokens": 199.75
+  }
+}

@@ -14,3 +14,9 @@ notebooks/.ipynb_checkpoints/
 
 # Локальные мелочи
 .DS_Store
+
+# DPO weights stay local and can be distributed as separate archives
+results/dpo_v1/**/adapter/
+results/dpo_v1/**/*_adapter.zip
+results/dpo_v1/t4_train/rk2_t4_training.zip
+/output/RK2_T4_submission.zip

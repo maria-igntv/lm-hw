@@ -1,0 +1,26 @@
+{
+  "weights_sha256": "10e6995fe976d36fdc128579b02679c90e4803cc64d2182962a9ecadfde96f06",
+  "pairs": {
+    "train": "ae7b7c3119e7a8b824775e0f88845160d718b09f115ffc174ad3e65d24158fc3",
+    "validation": "6cb5989de5c83c97d8fe4816df0d87029173a44d529c75d6065628abe8b42e7e"
+  },
+  "tensors": {
+    "tensors": 504,
+    "changed": 504,
+    "parameters": 33030144,
+    "finite": true
+  },
+  "review": {
+    "n": 16,
+    "dpo_position": {
+      "B": 12,
+      "A": 4
+    },
+    "votes_sha256": "403603101852fa112461d3aa8fa010081f2891ad9ce2294ec889eac7644e70f7"
+  },
+  "source_sha256": {
+    "rk2_t4_training.zip": "5c5358a886d45204f179a5b9e0d37e1fbd837cff44a385b1b7364163500804d7",
+    "rk2_t4_evaluation.zip": "671388a0aeaae6fc97289712d061e92abfadcd9d734a8f64373275487e3b0ea2",
+    "RK2_T4 (1).ipynb": "378ce7a0a2ac9559b4213f39b72093a2579b0ff673c99894fb91b811c488ef5f"
+  }
+}

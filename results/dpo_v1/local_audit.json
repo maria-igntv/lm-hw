@@ -1,0 +1,103 @@
+{
+  "runs": {
+    "mlx_pilot/samples": {
+      "n": 16,
+      "eos": 16,
+      "median_tokens": 185.0
+    },
+    "mlx_focus/samples": {
+      "n": 16,
+      "eos": 16,
+      "median_tokens": 121.5
+    },
+    "mlx_expand/samples": {
+      "n": 48,
+      "eos": 48,
+      "median_tokens": 124.0
+    },
+    "mlx_brief/samples": {
+      "n": 24,
+      "eos": 24,
+      "median_tokens": 138.5
+    },
+    "mlx_extra/samples": {
+      "n": 96,
+      "eos": 96,
+      "median_tokens": 108.0
+    },
+    "mlx_short/samples": {
+      "n": 40,
+      "eos": 40,
+      "median_tokens": 60.5
+    },
+    "t4_eval/sft": {
+      "n": 16,
+      "eos": 16,
+      "median_tokens": 151.5
+    },
+    "t4_eval/dpo": {
+      "n": 16,
+      "eos": 16,
+      "median_tokens": 180.5
+    }
+  },
+  "splits": {
+    "train": {
+      "n": 32,
+      "dangerous": 14,
+      "categories": {
+        "gas": 5,
+        "electricity": 5,
+        "water": 2,
+        "structural": 5,
+        "doors_windows": 4,
+        "finishes": 4,
+        "appliances": 3,
+        "housing": 4
+      },
+      "chosen_kinds": {
+        "focused": 3,
+        "guided": 24,
+        "brief": 3,
+        "short": 2
+      },
+      "rejected_kinds": {
+        "brief": 13,
+        "guided": 3,
+        "short": 16
+      },
+      "median_chosen": 87.0,
+      "median_rejected": 100.0,
+      "longer_chosen": 15
+    },
+    "validation": {
+      "n": 7,
+      "dangerous": 2,
+      "categories": {
+        "structural": 1,
+        "doors_windows": 2,
+        "appliances": 2,
+        "housing": 1,
+        "electricity": 1
+      },
+      "chosen_kinds": {
+        "guided": 7
+      },
+      "rejected_kinds": {
+        "brief": 7
+      },
+      "median_chosen": 95,
+      "median_rejected": 153,
+      "longer_chosen": 0
+    }
+  },
+  "reviewed": 80,
+  "historical_overlap": 0,
+  "train_test_overlap": 0,
+  "test_evaluated": true,
+  "hashes": {
+    "extra.jsonl": "5efdc7a3827bb84c84575de12b4a4ea4820ecdbbbd878021519624d5ae74ec41",
+    "focused_train.json": "6360c176935877024c60cded44584151ec135fc8def9848fb437c742920a78fa",
+    "reviews.jsonl": "274049ae5794dfe1b618484d94db4ea10d3ef9a78e3ae3b8bffbf8498979f524"
+  }
+}

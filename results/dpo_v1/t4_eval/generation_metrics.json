@@ -1,0 +1,25 @@
+{
+  "sft": {
+    "n": 16,
+    "mean_tokens": 202.875,
+    "median_tokens": 151.5,
+    "repeats": [],
+    "length_stops": []
+  },
+  "dpo": {
+    "n": 16,
+    "mean_tokens": 199.75,
+    "median_tokens": 180.5,
+    "repeats": [],
+    "length_stops": []
+  },
+  "identical": [
+    "test_dpo_02",
+    "test_dpo_04",
+    "test_dpo_06",
+    "test_dpo_08",
+    "test_dpo_13",
+    "test_dpo_14",
+    "test_dpo_16"
+  ]
+}

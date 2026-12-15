@@ -1,0 +1,43 @@
+{
+  "model": "Qwen3.8-27B",
+  "temperature": 0,
+  "max_tokens": 2048,
+  "score_protocol": "judge_v3.0",
+  "expected_requests": 32,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "household_pair",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "winner",
+          "reason",
+          "critical_A",
+          "critical_B"
+        ],
+        "properties": {
+          "winner": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "tie"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "critical_A": {
+            "type": "boolean"
+          },
+          "critical_B": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

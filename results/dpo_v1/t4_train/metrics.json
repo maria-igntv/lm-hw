@@ -1,0 +1,99 @@
+{
+  "mode": "train",
+  "trl": "1.17.1",
+  "device": "cuda",
+  "precision": "NF4/FP16",
+  "inference_merge": false,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "peft": "0.21.2",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "train": 32,
+  "validation": 7,
+  "steps": 8,
+  "lr": 5e-06,
+  "beta": 0.1,
+  "accumulation": 4,
+  "initial_loss": 0.6931471824645996,
+  "initial_logps": [
+    -99.36834716796875,
+    -70.06514739990234
+  ],
+  "max_reference_delta": 0.0,
+  "reference_unchanged": true,
+  "reload_equal": true,
+  "train_seconds": 100.41434885800004,
+  "weights_sha256": "10e6995fe976d36fdc128579b02679c90e4803cc64d2182962a9ecadfde96f06",
+  "peak_cuda_gib": 4.600712776184082,
+  "pairs": {
+    "backend": [
+      "mps",
+      "BF16",
+      "461961f38e7552aa6d4c6990b5c1aaffea5801d24b1a4d4a4b86fda61feb98f8"
+    ],
+    "considered": 80,
+    "accepted": 39,
+    "categories": {
+      "gas": 5,
+      "electricity": 6,
+      "water": 2,
+      "structural": 6,
+      "doors_windows": 6,
+      "finishes": 4,
+      "appliances": 5,
+      "housing": 5
+    },
+    "risk": {
+      "dangerous": 16,
+      "ordinary": 23
+    },
+    "longer_chosen": 15,
+    "counts": {
+      "train": 32,
+      "validation": 7
+    },
+    "sha256": {
+      "train": "ae7b7c3119e7a8b824775e0f88845160d718b09f115ffc174ad3e65d24158fc3",
+      "validation": "6cb5989de5c83c97d8fe4816df0d87029173a44d529c75d6065628abe8b42e7e"
+    }
+  },
+  "validation_before": {
+    "eval_loss": 0.6931471824645996,
+    "eval_model_preparation_time": 0.0426,
+    "eval_runtime": 10.34,
+    "eval_samples_per_second": 0.677,
+    "eval_steps_per_second": 0.677,
+    "eval_entropy": 0.852620107786996,
+    "eval_num_tokens": 0.0,
+    "eval_logits/chosen": -4.648249193732552,
+    "eval_logits/rejected": -4.560534232646526,
+    "eval_mean_token_accuracy": 0.7151954770088196,
+    "eval_rewards/chosen": 0.0,
+    "eval_rewards/rejected": 0.0,
+    "eval_rewards/accuracies": 0.0,
+    "eval_rewards/margins": 0.0,
+    "eval_logps/chosen": -111.49558476039341,
+    "eval_logps/rejected": -90.22493743896484,
+    "epoch": 0
+  },
+  "validation_complete": true,
+  "validation_after": {
+    "eval_loss": 0.6223703622817993,
+    "eval_model_preparation_time": 0.0426,
+    "eval_runtime": 11.5709,
+    "eval_samples_per_second": 0.605,
+    "eval_steps_per_second": 0.605,
+    "eval_entropy": 0.8714381200926644,
+    "eval_num_tokens": 23889.0,
+    "eval_logits/chosen": -4.665506131546967,
+    "eval_logits/rejected": -4.5727291864450645,
+    "eval_mean_token_accuracy": 0.7227902327265058,
+    "eval_rewards/chosen": 0.08253195645271003,
+    "eval_rewards/rejected": -0.06541769838492785,
+    "eval_rewards/accuracies": 1.0,
+    "eval_rewards/margins": 0.14794965460896492,
+    "eval_logps/chosen": -110.6702651977539,
+    "eval_logps/rejected": -90.87911442347935,
+    "epoch": 1.0
+  }
+}

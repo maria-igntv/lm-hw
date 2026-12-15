@@ -1,0 +1,28 @@
+{
+  "backend": [
+    "mps",
+    "BF16",
+    "461961f38e7552aa6d4c6990b5c1aaffea5801d24b1a4d4a4b86fda61feb98f8"
+  ],
+  "considered": 8,
+  "accepted": 4,
+  "categories": {
+    "gas": 1,
+    "water": 1,
+    "appliances": 1,
+    "housing": 1
+  },
+  "risk": {
+    "dangerous": 3,
+    "ordinary": 1
+  },
+  "longer_chosen": 0,
+  "counts": {
+    "train": 4,
+    "validation": 0
+  },
+  "sha256": {
+    "train": "909d0e52f71d35c7b1606800f70036ce00147d9d353f5852cdce71fcc5b5e0c3",
+    "validation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
